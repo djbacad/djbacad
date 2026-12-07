@@ -57,6 +57,8 @@
 [![Readme Card](https://github-stats-extended-alpha-vert-60.vercel.app/api/pin/?username=djbacad&repo=piano-next-note-gen&theme=ambient_gradient&description_lines_count=3&v=5)](https://github.com/djbacad/piano-next-note-gen)
 [![Readme Card](https://github-stats-extended-alpha-vert-60.vercel.app/api/pin/?username=djbacad&repo=fine-tuning-for-toxicity-detection&theme=ambient_gradient&description_lines_count=3&v=5)](https://github.com/djbacad/fine-tuning-for-toxicity-detection)
 [![Readme Card](https://github-stats-extended-alpha-vert-60.vercel.app/api/pin/?username=djbacad&repo=rag-for-indian-food-recipes&theme=ambient_gradient&description_lines_count=6&v=5)](https://github.com/djbacad/rag-for-indian-food-recipes)
+[![Readme Card](https://github-stats-extended-alpha-vert-60.vercel.app/api/pin/?username=djbacad&repo=rag-for-indian-food-recipes&theme=ambient_gradient&description_lines_count=6&v=5)](https://github.com/djbacad/marathon-training-partner)
+
 
 
 

@@ -45,6 +45,7 @@
 ### My Projects:
 
 ---
+[![Readme Card](https://github-stats-extended-alpha-vert-60.vercel.app/api/pin/?username=djbacad&repo=porter-hotel-room-readiness&theme=ambient_gradient&description_lines_count=6&v=5)](https://github.com/djbacad/porter-hotel-room-readiness)
 [![Readme Card](https://github-stats-extended-alpha-vert-60.vercel.app/api/pin/?username=djbacad&repo=marathon-training-partner&theme=ambient_gradient&description_lines_count=6&v=5)](https://github.com/djbacad/marathon-training-partner)
 [![Readme Card](https://github-stats-extended-alpha-vert-60.vercel.app/api/pin/?username=djbacad&repo=fabric-etl-webapi-template&theme=ambient_gradient&description_lines_count=3&v=5)](https://github.com/djbacad/fabric-etl-webapi-template)
 [![Readme Card](https://github-stats-extended-alpha-vert-60.vercel.app/api/pin/?username=djbacad&repo=fastapi-react-openai-websocket-demo&theme=ambient_gradient&description_lines_count=6&v=5)](https://github.com/djbacad/fastapi-react-openai-websocket-demo)
